@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class JavaCraps {
+public class Day1 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         boolean keepPlaying = true;
