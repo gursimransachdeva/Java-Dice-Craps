@@ -15,4 +15,5 @@ I finished the complete code by adding the betting amount to the game so the gam
 - indexOf syntax (created on line 11) - Day 1
 - substrings & casting (created on lines 10 and 41) - Day 2
 - return concat string (line 23) - Day 3
+
 DEBUGGED ALL ON DAY 3
