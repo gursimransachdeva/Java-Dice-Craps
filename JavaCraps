@@ -1,0 +1,68 @@
+    import java.util.Scanner;
+
+    public class JavaCraps {
+        public static void main(String[] args) {
+            Scanner input = new Scanner(System.in);
+            boolean keepPlaying = true;
+            
+            System.out.println("🎲 Welcome to Street Craps! 🎲");
+            System.out.println("Enter your name_betamount in this format: gursi_42");
+            String player_name = input.nextLine(); 
+            int underscore = player_name.indexOf("_");
+            String first_name = player_name.substring(0, underscore);
+            int betamount = Integer.parseInt(player_name.substring(underscore + 1));
+            
+            while (keepPlaying) {
+                System.out.println("\n--- NEW ROUND ---");
+                System.out.println("Press Enter to roll the Come Out roll...");
+                input.nextLine();
+                
+                int die1 = (int)(Math.random() * 6) + 1;
+                int die2 = (int)(Math.random() * 6) + 1;
+                int comeOutRoll = die1 + die2;
+                System.out.println(first_name + ", you rolled a " + comeOutRoll);
+                
+                if (comeOutRoll == 7 || comeOutRoll == 11) {
+                    System.out.println("Pass! You win $" + betamount + " on the come out roll!");
+                } 
+                else if (comeOutRoll == 2 || comeOutRoll == 3 || comeOutRoll == 12) {
+                    System.out.println("Craps! You lose $" + betamount + ".");
+                } 
+                else {
+
+                    int point = comeOutRoll;
+                    System.out.println("The Point is now: " + point);
+                    
+                    int currentRoll = 0;
+
+                    while (!(currentRoll == point || currentRoll == 7)) {
+                        System.out.println("Press Enter to roll for the point...");
+                        input.nextLine(); 
+                        die1 = (int)(Math.random() * 6) + 1;
+                        die2 = (int)(Math.random() * 6) + 1;
+                        currentRoll = die1 + die2;
+                        
+                        System.out.println("You rolled a " + currentRoll);
+                    }
+
+                    if (currentRoll == point) {
+                        System.out.println("You hit the point! You win $" + betamount + "!");
+                    } else {
+                        System.out.println("7 Out! You lose $" + betamount + ".");
+                    }
+                }
+                
+                System.out.print("\nDo you want to play again? (yes/no): ");
+                String response = input.nextLine();
+                
+                if (response.equalsIgnoreCase("yes")) {
+                    keepPlaying = true;
+                } else {
+                    keepPlaying = false;
+                    System.out.println("Thanks for playing!");
+                }
+            }
+            
+            input.close();
+        }
+    }
