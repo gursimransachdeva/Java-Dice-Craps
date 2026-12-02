@@ -22,7 +22,9 @@ I finished the complete code by adding the betting amount to the game so the gam
 
 **How do you play Craps?:**
 The Roller: Everyone rolls two dice. The highest roll becomes the "Roller". Ties re-roll until a winner is decided. The Bets: The Roller sets the bet amount. All other players must collectively match that bet. The Come Out Roll: Roller bets on "Pass" (aiming for 7 or 11). Others bet on "Crap" (aiming for 2, 3, or 12).
-The Point: If the first roll is NOT a 7, 11, 2, 3, or 12, the rolled number becomes "The Point". Rolling for the Point: Pass bets now win if the Roller hits the Point before rolling a 7. Crap bets (7 Out) now win if the Roller hits a 7 before the Point. The Payout: Winner takes the pot (doubling their money). If the crowd wins, they split the Roller's money. When does a player win?
+The Point: If the first roll is NOT a 7, 11, 2, 3, or 12, the rolled number becomes "The Point". Rolling for the Point: Pass bets now win if the Roller hits the Point before rolling a 7. Crap bets (7 Out) now win if the Roller hits a 7 before the Point. The Payout: Winner takes the pot (doubling their money). If the crowd wins, they split the Roller's money. 
+
+When does a player win?
 
 What code components are necessary to build the game?
 
