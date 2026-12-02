@@ -9,3 +9,10 @@ I finished the code for java dice craps with all the requirements listed and deb
 
 **Day 3** 
 I finished the complete code by adding the betting amount to the game so the game can be a 1 on 1, player vs. computer. Then I started working on the mastery check portion of the code, so I included a feature where the player gets to input their name and the amount they would like to be into their name. I made it two digit, so it can be easier to use later on. Then, I used substring to extract the username and parseint() to get the number inside the given username. 
+
+**Mastery Check Requirements Fullfilled**
+- Scanner Creation (created on line 5) - Day 1
+- indexOf syntax (created on line 11) - Day 1
+- substrings & casting (created on lines 10 and 41) - Day 2
+- return concat string (line 23) - Day 3
+DEBUGGED ALL ON DAY 3
