@@ -34,3 +34,4 @@ The code components that were necessary to build the game are having a while loo
 DeMorgan's law applies to the logic especially in the while loop since we need to check if the role is !(roll == 7 || roll == 11). This is because this is an automatic win and the code loops until the roll is either the point or 7/11.
 
 **Create a truth table based on the game logic.**
+https://docs.google.com/spreadsheets/d/1-FASB0IfzpaAcEi_E-f5LUx9-XA2Q1MeKA0mDsTDWlI/edit?usp=sharing 
